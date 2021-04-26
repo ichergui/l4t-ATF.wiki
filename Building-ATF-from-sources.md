@@ -20,7 +20,7 @@ Download the pre-built toolchain binaries from linaro website.
 $ wget http://releases.linaro.org/components/toolchain/binaries/7.3-2018.05/aarch64-linux-gnu/gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xz
 ``` 
 
-* Extract both toolchains:
+* Extract the toolchain:
 
 ```
 $ sudo tar -C /opt -xf gcc-linaro-7.3.1-2018.05-x86_64_aarch64-linux-gnu.tar.xz
